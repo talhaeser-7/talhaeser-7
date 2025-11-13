@@ -3,7 +3,7 @@
 <h2 align="left">Hi 👋! My name is Talha Eser and I'm a Frontend Developer</h2>
 
 <!-- Sağ üstte React animasyonlu GIF -->
-<div align="right">
+<div align="center">
   <img height="200" src="https://media.giphy.com/media/iIqmM5tTjmpOB9mpbn/giphy.gif" alt="react animation" />
 </div>
 
@@ -57,8 +57,6 @@
 <!-- Boşluk bırakma -->
 <br clear="both" />
 
-<!-- Snake animasyonu -->
-<img src="https://raw.githubusercontent.com/talhaeser-7/talhaeser-7/output/snake.svg" alt="Snake animation" />
 
 ###
 
