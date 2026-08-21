@@ -1,1 +1,1 @@
-<img width="1012" height="447" alt="ascii-profile (3)" src="https://github.com/user-attachments/assets/ed3aebde-6f30-446b-91ba-e1c0564cdd7f" />
+<img width="1012" height="424" alt="ascii-profile (5)" src="https://github.com/user-attachments/assets/a9377089-646c-4a02-a78c-ee3967ceb269" />
