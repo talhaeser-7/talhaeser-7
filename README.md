@@ -1,55 +1,70 @@
-<h2 align="left">Hi 👋! My name is Talha Eser and I'm a Frontend Developer</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="30" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" height="30" alt="jira logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="30" alt="sass logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/storybook/storybook-original.svg" height="30" alt="storybook logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="30" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/towergit/towergit-original.svg" height="30" alt="towergit logo"  />
-</div>
-
-###
-
-<div align="left">
-  <a href="estalha06@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/talha-eser/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-</div>
-
-###
+<!--
+  ascii-profile.svg dosyasını bu deponun köküne yükle.
+  Renkli neofetch kartı GitHub'da yalnızca SVG olarak doğru görünür.
+-->
 
 <div align="center">
-  <img height="200" src="https://media.giphy.com/media/iIqmM5tTjmpOB9mpbn/giphy.gif" alt="react animation" />
+  <img src="./ascii-profile.svg" alt="talha eser — GitHub profile" />
 </div>
 
+<details>
+<summary>Düz metin sürüm</summary>
 
-###
+```text
+                                                                          talha@eser -------------------------------------------
+                                 `   ^/-  ^!
+                                    \[;>^:  :v?                           Kernel: .................................. Siu Digital
+                                \v?-.   .`-                               Host: ................................ Ankara, Türkiye
+                                  r   .~"                                 Languages.Programming: ........ JavaScript, TypeScript
+                                   |`                     tL
+                                     ~;.</:'    - ` '       >/            - Contact ────────────────────────────────────────────
+                                "''   rLL `__'"   |l'`         ^          GitHub: .................................. talhaeser-7
+                        ;|v\_          -_>    ,'"  . ;   `L    <!         Website: .................. https://www.talhaeser.com/
+                                               ; \> `|     -    )
+                                       ~,^:                      ^        - GitHub Stats ───────────────────────────────────────
+                      |-                `_ .-,-|"-                ,       Repos: ............................................. 8
+                                       ,!/;                        .      Stars: ............................................. 4
+                                     ru1<+<+"-   -                        Followers: ......................................... 6
+                                    ]ZIoJ)zr^!_  .;:      :          ^
+                                  cbpqZ}}}i)?!>tiJitutr.vz[<_      ``Y
+                   !||!.`_>\/[IhC#p80088bmwUdOOXdd#bdqCJkC]?:      ";(
+                 :>Lci}ChCkXaUUaww#ppbppOO#00#000##pmUwXo1t\l        /.
+                "!>*x{}jIChkUqwp#Opbbbbbbbbbbbbbbbppbmbmmdhj}        ,
+               ':~>cxiJJJ}ohXqwmmppbbbbbbbbbbbbbbbbpmmmbwdadX: .     :
+              `-'^*{IhhkCooohXqddbppbbbbbbbbbbbbbbbpppbdqwqq}-<  ,   r
+              '.~*nZCnXXp8pwUdXqqmb#OpppbbbbbbbbbbbbbbwdUUXq)    .
+             ,'">~        :^*IXwdwbmmbOppOOO##OOO#OOOpbmdXaku       <
+            ___'                 >ihaaqdmmdqw#&QBQB%B$$8#bUoC
+           _:''.-'';!<><|>+: -`   'l{IkaUUUUJ(~^,.  :"[nCb#md
+          !!, -.,:             '.--:(iIXqaZz`            ,|lw    `
+'  `     ;+~"_"`      !     x       Ljd00#]  -,;>>LlYixul*[[d
+'  '-    +^^<?*lL?;-!vxIC}n0d]_ ,   ]U8pp&|"> `        '\)lup
+, .,    ,+;+\[iutn}tL+:!?l*x{hoc|L*[ZO#bpQno*tJ~'   U(  "Yufb+  i
+'       ":-"v{oZhUddmdwdqdmpwXnnIj{fomObb#madUI1Ib##dXXqoIaapY  Lj
+        _:'+liIhUwmm#0000##pbwUXXkIfZbpbbpOOb8&Mmnn}}ZhqmbmXwz YpO
+ ~  `    :'+)znCkqwpppbbbbpOpmqdUkZZaOpbbbppppbp#0888#0#Opdkq> bmb
+ `- ``   ,:~/[1oUdwpppbbbpO0pjtfIkdmbObbbbbbpppbbbbbpppbpppXk h@@
+   `     `:_"/tJoaqwpOOOO0##xroqm#0&8ObbbbbbpUOppbbbbbbbbppXzC@&*
+    ',.  `,',!vtuICaUUwwUkC] LikwhiJw%8#O##O#UkOOpbbbbbbbpOX1&pW
+          `;,:+\cxjCkUqUaCo<  '    _/jwQ$$0QQmIZd8Opbbbbbp0Z}W@
+             ,"r(t}hCoZXUqZ>        ;;,"'   tOqJ1hw0OpppO##JQ@
+             ,!(zi{uvcuCkCIz(\~       +(</\X@88b}{CUmbbpmwU]J
+             _^(iI>      :;?';`  , |cc)/LuYI#bBMUzJXUUqUkIJ?
+              :LCq    - .~\l*uYt]a#OmqU1{ut]i*)z>)!^nkaa{cz
+           `   :zU}uf|        `_<rlthko1ifJiZI\-'   cokk*)<
+             . '!j8b#bpkfx(\c}ah{1tv(*uu[)L|   ;   |ZUa(:*
+           `'  ',|jaoXdUjjZIfc*z{hq8%$Bph}jqw#%@M{?0dh(>(
+               `'  LJ{Io{c*)]nkXXXXqqUUaUmppO0##ad&mt\|>`
+               '`  :(z{}1u)(\|?Lv*[JI}nnCjZkm##pkw}r(>;_
+                    ~[fIZConn{}f(,"**r|]{jkUmpd}l[vv!"
+            -        <liCw#bppb#db8&0OOObbpbbqZ(*t\-+
+            '`        |r>)}nkmp#Q8&8000000bbUC(>l. [|
+             `        -  r,'x}X}CdXqa8mpbwX1IY`<  x#
+            '..            r\?cl!ctxjnlz1]iI)   +jaU|
+          _ -.'' `       - -  :  -|>t<'~?[!   ,JCahCU0n[  t
+            .------                         -uhkkako}Ummwv @?
+            ',,'''','                     ^fhZkkaXkZfkqwm8(i&W@o+
+,           .,,,,,',__:'-             ^lJIXqqdwqXaCoxCdmpMk:whhpazMz
+```
+
+</details>
